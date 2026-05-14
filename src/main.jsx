@@ -164,7 +164,7 @@ const sampleCompanies = [
 
 const resources = [
   ["Claude 10 个金融 Agent 场景地图", "用于第 1 周导入和最终选题参考"],
-  ["6 个重点 Agent Lite 课堂讲义", "对应第 2-7 周轻量实作"],
+  ["6 个重点 Agent 案例课堂讲义", "对应第 2-7 周轻量实作"],
   ["CSMAR 数据字段说明样例", "帮助学生理解公司、年份、字段和口径"],
   ["Agent Card / Data Card / Skill Prompt 模板", "作为小组项目的过程性证据"],
   ["Quality Check 表与项目 Rubric", "支撑可检查、可解释、可复核的输出"]
@@ -209,18 +209,18 @@ function App() {
 
       <section className="dashboard" id="overview">
         <div className="intro">
-          <p className="eyebrow"><Sparkles size={16} /> 校级重点课程建设 · 微课程</p>
+          <p className="eyebrow"><Sparkles size={16} /> 微课程</p>
           <h1>金融智能体设计与应用</h1>
-          <p className="tagline">把真实金融工作流拆成可复核的 AI Agent 项目</p>
           <p className="lead">
-            课程面向本科生，以结构化上市公司数据为主要输入，围绕 10 类金融 Agent 场景，
+            面向本科生，手把手训练学生将真实金融工作流设计成可复核的 AI Agent 项目，
+            让智能体成为未来金融工作的得力助手。课程以结构化上市公司数据为主要输入，围绕 10 类金融 Agent 场景，
             训练学生完成金融问题定义、数据口径整理、Skill Prompt 设计、输出质量检查与展示表达。
           </p>
           <div className="quick-facts" aria-label="课程基本信息">
             <div><strong>1 学分</strong><span>微课程</span></div>
             <div><strong>8 周</strong><span>项目化组织</span></div>
             <div><strong>10 类</strong><span>金融 Agent 场景</span></div>
-            <div><strong>6 个</strong><span>重点 Agent Lite</span></div>
+            <div><strong>6 个</strong><span>重点 Agent 案例</span></div>
           </div>
         </div>
         <div className="operations-panel" aria-label="课程运营面板">
@@ -235,11 +235,11 @@ function App() {
             <ArrowRight size={18} />
             <FlowStep icon={<MessageSquareText size={18} />} label="Skill Prompt" />
             <ArrowRight size={18} />
-            <FlowStep icon={<ClipboardCheck size={18} />} label="复核产物" />
+            <FlowStep icon={<ClipboardCheck size={18} />} label="Agent" />
           </div>
           <div className="mini-metrics">
             <Metric icon={<BookOpen />} label="课程资源" value="讲义 + 模板 + 数据包" />
-            <Metric icon={<UsersRound />} label="团队建设" value="汪小圈 / 刘凌" />
+            <Metric icon={<UsersRound />} label="团队建设" value="汪小圈 / 刘凌 / 林仁文" />
             <Metric icon={<ShieldCheck />} label="输出标准" value="可检查 · 可解释 · 可复核" />
           </div>
         </div>
@@ -293,7 +293,7 @@ function App() {
           <div className="section-title compact">
             <p className="eyebrow"><CalendarDays size={16} /> 8-Week Sprint</p>
             <h2>教学安排</h2>
-            <p>第 1 周建立场景地图，第 2-7 周完成重点 Agent Lite 实作，第 8 周展示最终项目。</p>
+            <p>第 1 周建立场景地图，第 2-7 周完成重点 Agent 案例实作，第 8 周展示最终项目。</p>
           </div>
           <div className="timeline">
             {weeks.map(([week, title, deliverable, goals]) => (
@@ -411,7 +411,7 @@ function App() {
 
       <footer>
         <p>上海对外经贸大学 · 金融管理学院</p>
-        <p>课程负责人：汪小圈；团队成员：刘凌等。网站为课程建设原型，可继续接入学习通、思源学堂和课程数据包。</p>
+        <p>课程负责人：汪小圈；团队成员：刘凌、林仁文等。网站为课程建设原型，可继续接入学习通、思源学堂和课程数据包。</p>
       </footer>
     </main>
   );
