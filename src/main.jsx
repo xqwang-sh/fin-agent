@@ -210,7 +210,8 @@ function App() {
       <section className="dashboard" id="overview">
         <div className="intro">
           <p className="eyebrow"><Sparkles size={16} /> 校级重点课程建设 · 微课程</p>
-          <h1>把真实金融工作流拆成可复核的 AI Agent 项目</h1>
+          <h1>金融智能体设计与应用</h1>
+          <p className="tagline">把真实金融工作流拆成可复核的 AI Agent 项目</p>
           <p className="lead">
             课程面向本科生，以结构化上市公司数据为主要输入，围绕 10 类金融 Agent 场景，
             训练学生完成金融问题定义、数据口径整理、Skill Prompt 设计、输出质量检查与展示表达。

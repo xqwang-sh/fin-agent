@@ -130,10 +130,20 @@ p {
 
 h1 {
   max-width: 980px;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
   color: var(--ink);
   font-size: clamp(42px, 6vw, 82px);
   line-height: 1.02;
+  letter-spacing: 0;
+}
+
+.tagline {
+  max-width: 840px;
+  margin-bottom: 18px;
+  color: #20302c;
+  font-size: clamp(24px, 3.2vw, 42px);
+  font-weight: 800;
+  line-height: 1.22;
   letter-spacing: 0;
 }
 
