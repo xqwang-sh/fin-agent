@@ -139,10 +139,10 @@ const weeks = [
 ];
 
 const assessment = [
-  { item: "考勤与课堂参与", value: 10, color: "#0f9f8f" },
-  { item: "平时作业", value: 40, color: "#4f6fd8" },
-  { item: "最终小组项目", value: 40, color: "#de5b45" },
-  { item: "小组展示", value: 10, color: "#d08a1f" }
+  { item: "考勤与课堂参与", short: "考勤", value: 10, color: "#0f9f8f" },
+  { item: "平时作业", short: "作业", value: 40, color: "#4f6fd8" },
+  { item: "最终小组项目", short: "项目", value: 40, color: "#de5b45" },
+  { item: "小组展示", short: "展示", value: 10, color: "#d08a1f" }
 ];
 
 const projectRubric = [
@@ -315,7 +315,7 @@ function App() {
           <ResponsiveContainer width="100%" height={280}>
             <BarChart data={assessment} margin={{ top: 16, right: 8, bottom: 8, left: -20 }}>
               <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#d8dfdc" />
-              <XAxis dataKey="item" tickLine={false} axisLine={false} interval={0} tick={{ fontSize: 11 }} />
+              <XAxis dataKey="short" tickLine={false} axisLine={false} interval={0} tick={{ fontSize: 12 }} />
               <YAxis tickLine={false} axisLine={false} tick={{ fontSize: 12 }} />
               <Tooltip formatter={(value) => `${value}%`} />
               <Bar dataKey="value" radius={[8, 8, 0, 0]}>
